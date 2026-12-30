@@ -88,6 +88,13 @@ For clients that only run local (stdio) servers, use the
 }
 ```
 
+### Not connecting?
+
+Some antivirus apps that scan HTTPS traffic, such as Avast and AVG, can block
+AI tool servers. Use `https://api.iconixto.com/mcp/stream` instead. It's the
+same server at another address. You can also add an exception for
+`api.iconixto.com` in the antivirus.
+
 ## Tools
 
 All three tools are read-only.
