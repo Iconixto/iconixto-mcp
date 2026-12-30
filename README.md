@@ -139,9 +139,10 @@ The icons are covered by the [Iconixto terms](https://www.iconixto.com/terms).
 You may use free styles in personal and commercial projects. Don't resell
 or redistribute the icons as standalone assets.
 
-This repository holds documentation only, under the [MIT license](LICENSE).
-Iconixto hosts and runs the server itself, and the license doesn't cover
-the icons.
+This repository holds documentation and configuration examples only, under
+the [MIT license](LICENSE). The MIT license doesn't cover the Iconixto icons,
+artwork or brand, or the hosted server at `https://api.iconixto.com/mcp`.
+Iconixto runs the server, and the terms above cover the icons.
 
 ## Support
 
