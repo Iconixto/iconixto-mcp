@@ -126,7 +126,7 @@ With a license, you can generate Pro icons as React components with
 - **Website:** [iconixto.com/icons](https://www.iconixto.com/icons) to search,
   customise and download SVG or PNG.
 - **React:** `npm install iconixto` ([docs](https://www.iconixto.com/docs)).
-- **Figma:** the [Iconixto plugin](https://www.figma.com/community/plugin/1290284374412476800).
+- **Figma:** the [Iconixto plugin](https://www.figma.com/community/plugin/1720453564768371402).
 - **For AI tools that browse:** [llms.txt](https://www.iconixto.com/llms.txt)
   and the [full icon index](https://www.iconixto.com/llms-full.txt).
 
